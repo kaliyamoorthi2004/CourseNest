@@ -1,0 +1,164 @@
+body {
+  background-color: #f8f9fa;
+}
+
+/* Dark mode support */
+[data-bs-theme="dark"] {
+  color-scheme: dark;
+}
+
+[data-bs-theme="dark"] body {
+  background-color: #1a1a1a;
+  color: #e0e0e0;
+}
+
+[data-bs-theme="dark"] .card {
+  background-color: #2d2d2d;
+  border-color: #404040;
+}
+
+[data-bs-theme="dark"] .card-body {
+  background-color: #2d2d2d;
+  color: #e0e0e0;
+}
+
+[data-bs-theme="dark"] .list-group-item {
+  background-color: #2d2d2d;
+  border-color: #404040;
+  color: #e0e0e0;
+}
+
+[data-bs-theme="dark"] .list-group-item-info {
+  background-color: rgba(13, 110, 253, 0.15);
+  border-color: rgba(13, 110, 253, 0.5);
+}
+
+[data-bs-theme="dark"] .alert {
+  background-color: #2d2d2d;
+  border-color: #404040;
+  color: #e0e0e0;
+}
+
+[data-bs-theme="dark"] .form-control {
+  background-color: #3a3a3a;
+  border-color: #505050;
+  color: #e0e0e0;
+}
+
+[data-bs-theme="dark"] .form-control:focus {
+  background-color: #3a3a3a;
+  border-color: #0d6efd;
+  color: #e0e0e0;
+}
+
+[data-bs-theme="dark"] .input-group-text {
+  background-color: #3a3a3a;
+  border-color: #505050;
+  color: #e0e0e0;
+}
+
+[data-bs-theme="dark"] h1,
+[data-bs-theme="dark"] h2,
+[data-bs-theme="dark"] h3,
+[data-bs-theme="dark"] h4,
+[data-bs-theme="dark"] h5,
+[data-bs-theme="dark"] h6 {
+  color: #e0e0e0;
+}
+
+[data-bs-theme="dark"] .text-muted {
+  color: #aaaaaa !important;
+}
+
+[data-bs-theme="dark"] .bg-light {
+  background-color: #2d2d2d !important;
+}
+
+[data-bs-theme="dark"] .border-info {
+  border-color: rgba(13, 110, 253, 0.5) !important;
+}
+
+[data-bs-theme="dark"] .transition-cards:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5) !important;
+}
+
+/* custom navbar gradient */
+.navbar-custom {
+  background: linear-gradient(90deg, #0d6efd 0%, #6610f2 100%);
+  padding: 1rem 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+[data-bs-theme="dark"] .navbar-custom {
+  background: linear-gradient(90deg, #0a4fc9 0%, #5208c9 100%);
+}
+
+.navbar-custom .nav-link,
+.navbar-custom .navbar-brand {
+  color: #fff !important;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+.navbar-custom .navbar-brand {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+.navbar-custom .nav-link:hover {
+  color: #ffc107 !important;
+  transform: translateY(-2px);
+}
+.navbar-custom .navbar-brand:hover {
+  transform: scale(1.05);
+}
+
+/* card hover transitions */
+.transition-cards {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.transition-cards:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15) !important;
+}
+
+#root {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
